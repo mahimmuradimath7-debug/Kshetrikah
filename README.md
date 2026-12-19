@@ -43,6 +43,46 @@ Farmers often identify crop diseases and pest infestations **only after visible 
 
 ---
 
+## 📸 Screenshots
+
+### Command Center & Outbreak Radar
+![Kshetrikah Home & Outbreak Radar](docs/screenshots/home.png)
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>AI Diagnosis Wizard — Field Scan &amp; Lesion Detection</strong><br />
+      <img src="docs/screenshots/wizard-scan.png" alt="AI Diagnosis Wizard Specimen Scan" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Validated Diagnostic Output &amp; Lesion Localization</strong><br />
+      <img src="docs/screenshots/wizard-results.png" alt="AI Diagnosis Wizard Results and Lesion Boxes" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Geospatial Surveillance &amp; Hotspot GIS Map</strong><br />
+      <img src="docs/screenshots/gis-map.png" alt="Geospatial Surveillance and Hotspot Map" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Crop &amp; Fertilizer Recommendation Engine</strong><br />
+      <img src="docs/screenshots/recommend.png" alt="Crop and Fertilizer Recommendation Engine" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Pest-Trap &amp; IoT Field Sensors Grid</strong><br />
+      <img src="docs/screenshots/traps-sensors.png" alt="Pest Trap and IoT Field Sensors" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Agriculture Officials Surveillance Dashboard</strong><br />
+      <img src="docs/screenshots/officials-dashboard.png" alt="Government of Maharashtra Agriculture Surveillance Dashboard" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ## ✨ Key Features
 
 ### 1. 🤖 Dual-Model Consensus AI Engine
@@ -407,6 +447,8 @@ Kshetrikah_final/
 │   └── resnet50_inference.py   # Legacy (now delegates to YOLO)
 ├── data/
 │   └── Datasets/               # Raw training datasets (not committed)
+├── docs/
+│   └── screenshots/            # Application UI screenshots for README
 ├── public/samples/             # Sample disease images
 └── .env.example                # Environment template
 ```
